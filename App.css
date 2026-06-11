@@ -1,0 +1,100 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;     
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;  
+
+}
+.button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.button-increment {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    margin-right: 5px;
+  
+    width: 80px;
+    height:  30px;
+    border-radius: 5px;
+}
+.button-reset {
+    background-color: #b02e27;
+    color: white;
+    border: none;
+    width: 80px;
+    height:  30px;
+    border-radius: 5px;
+}
+.button-pluse {
+    background-color: #363636;
+    color: white;
+    margin-right: 5px;
+    border: none;
+    width: 60px;
+    height:  30px;
+    border-radius: 5px;
+}
+.button-minus {
+    background-color: #363636;
+    color: white;
+    margin-right: 5px;
+    border: none;
+        width: 60px;
+    height:  30px;
+    border-radius: 5px;
+}
+.button-return {
+    background-color: #b02e27;
+    color: white;
+    border: none;
+    width: 60px;
+    height:  30px;
+    border-radius: 5px;
+}
+.countinar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+.countinar-buttons{
+    display: flex;
+    background-color: azure;
+    justify-content: center;
+    align-items: center;
+}
+.App{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.total-average{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.countinar-buttonsh{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+
+}
